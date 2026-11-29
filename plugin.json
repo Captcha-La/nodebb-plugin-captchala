@@ -1,0 +1,31 @@
+{
+  "id": "nodebb-plugin-captchala",
+  "name": "CaptchaLa",
+  "description": "CaptchaLa CAPTCHA for the login, registration, new topic and reply forms.",
+  "url": "https://captcha.la",
+  "library": "./library.js",
+  "scripts": [
+    "static/lib/main.js"
+  ],
+  "modules": {
+    "../admin/plugins/captchala.js": "static/lib/admin.js"
+  },
+  "templates": "static/templates",
+  "languages": "languages",
+  "defaultLang": "en-GB",
+  "faIcon": "fa-shield",
+  "hooks": [
+    { "hook": "static:app.load",           "method": "init" },
+    { "hook": "filter:admin.header.build", "method": "addAdminNav" },
+    { "hook": "action:settings.set",       "method": "onSettingsSet" },
+
+    { "hook": "filter:login.build",        "method": "renderLoginCaptcha" },
+    { "hook": "filter:register.build",     "method": "renderRegisterCaptcha" },
+
+    { "hook": "filter:login.check",        "method": "checkLogin" },
+    { "hook": "filter:register.check",     "method": "checkRegister" },
+    { "hook": "filter:topic.post",         "method": "checkPost" },
+    { "hook": "filter:topic.reply",        "method": "checkPost" },
+    { "hook": "filter:post-queue.save",    "method": "checkQueuedPost" }
+  ]
+}

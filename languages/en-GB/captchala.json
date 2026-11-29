@@ -1,0 +1,29 @@
+{
+	"settings.intro": "Configure your CaptchaLa app credentials and the forms to protect.",
+	"settings.section.credentials": "Credentials",
+	"settings.help.title": "Need an app key?",
+	"settings.help.body": "Sign in at dash.captcha.la, create an app, and copy the App Key and App Secret here.",
+	"settings.saved": "CaptchaLa settings saved.",
+
+	"settings.app_key.label": "App Key",
+	"settings.app_key.help": "Find this in your CaptchaLa dashboard. Required.",
+	"settings.app_secret.label": "App Secret",
+	"settings.app_secret.help": "Server-side only. Never shown to visitors.",
+	"settings.lang.label": "Language",
+	"settings.lang.help": "Language tag (e.g. ja, pt-BR). Leave empty to follow the visitor's browser.",
+	"settings.protected_forms.label": "Protect these forms",
+	"settings.form.login": "Login",
+	"settings.form.register": "Registration",
+	"settings.form.post": "New topics and replies",
+	"settings.skip_admins.label": "Skip CAPTCHA for administrators",
+	"settings.skip_admins.help": "Administrators post without a challenge.",
+
+	"errors.generic": "CAPTCHA verification did not pass. Please try again.",
+	"errors.empty": "Please complete the CAPTCHA.",
+	"errors.cancelled": "Please complete the CAPTCHA to continue.",
+	"errors.token_consumed": "CAPTCHA token already used. Please try again.",
+	"errors.token_expired": "CAPTCHA token expired. Please try again.",
+	"errors.service_unavailable": "CAPTCHA service is temporarily unavailable. Please try again shortly.",
+	"errors.rate_limit": "Too many CAPTCHA attempts. Please wait a moment.",
+	"errors.config_missing": "CAPTCHA is not configured for this site. Contact the site owner."
+}

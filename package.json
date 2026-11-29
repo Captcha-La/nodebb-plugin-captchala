@@ -1,0 +1,45 @@
+{
+  "name": "nodebb-plugin-captchala",
+  "version": "1.0.1",
+  "description": "CaptchaLa CAPTCHA for NodeBB: protects the login, registration, new topic and reply forms.",
+  "main": "library.js",
+  "scripts": {
+    "test": "node --check library.js && node --check lib/client.js && node --check static/lib/main.js && node --check static/lib/admin.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Captcha-La/nodebb-plugin-captchala.git"
+  },
+  "keywords": [
+    "nodebb-plugin",
+    "captcha",
+    "captchala",
+    "antispam",
+    "spam",
+    "bot-protection"
+  ],
+  "homepage": "https://captcha.la",
+  "bugs": {
+    "url": "https://github.com/Captcha-La/nodebb-plugin-captchala/issues",
+    "email": "supply@captcha.la"
+  },
+  "author": {
+    "name": "CaptchaLa",
+    "email": "supply@captcha.la",
+    "url": "https://captcha.la"
+  },
+  "license": "GPL-3.0-or-later",
+  "nbbpm": {
+    "compatibility": "^4.0.0"
+  },
+  "files": [
+    "library.js",
+    "plugin.json",
+    "lib/",
+    "static/",
+    "languages/",
+    "vendor/",
+    "README.md",
+    "LICENSE"
+  ]
+}
